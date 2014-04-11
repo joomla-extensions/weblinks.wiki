@@ -15,3 +15,9 @@ Nothing. Weblinks will still work. However, the extension updates will now be ha
 ### How do I get Weblinks if I install Joomla 3.4?
 
 It will be listed on the JED in a special category, so you can download it in the normal way or use the JED store inside the Joomla Administrator.
+
+## Problems to solve
+
+1. Keep the contribution procedure for docs easy.
+2. Support translation of docs.
+3. Need to sort out how to live and dev versions of docs.
