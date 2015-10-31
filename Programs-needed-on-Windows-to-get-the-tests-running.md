@@ -18,3 +18,8 @@ Make sure that composer, git, curl and java can be executed from the console (CM
 
 Once you've installed the above software follow the steps in the README.md for Windows. 
 
+
+Note: If you run the tests and you always get issues with deleting the joomla-cms folder, then most probably tgitcache is locking the .git folder and php can't delete it. 
+
+> In turtoiseGit go to Settings / Icon overlays, in section "Status cache" select "None". TGitCache.exe will disappear from the process list. If you need it again, you can turn it on by selecting other option, like "Default". After a click in an explorer window the TGitCache.exe will run again.
+http://stackoverflow.com/questions/16773257/how-can-i-stop-and-start-tgitcache-exe-gracefully
