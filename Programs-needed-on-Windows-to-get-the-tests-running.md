@@ -11,7 +11,7 @@ Other software that you would need:
 - Firefox https://www.mozilla.org/en-US/firefox/new
 - composer https://getcomposer.org/download/
 - git https://git-scm.com/download/win 
-- curl http://curl.haxx.se/download.html (download the version with SSL)
+- curl http://curl.haxx.se/download.html (Recommended here is to get the MSI version from Edward LoPinto: http://www.confusedbycode.com/curl/ - it comes with the certificate bundle (ca-cert-bundle.crt) and you would be able to connect over https). If you download any other version that doesn't come with the certificate bundle you would have to either install  it yourself, or use the insecure flag in robo.ini to load the resources even if the certificates don't match)
 - java https://java.com/en/download/
 
 Make sure that composer, git, curl and java can be executed from the console (CMD). 
