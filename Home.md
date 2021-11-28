@@ -16,7 +16,7 @@ Nothing. Weblinks will still work. However, the extension updates will now be ha
 
 It will be listed on the JED in a special category, so you can download it in the normal way or use the JED store inside the Joomla Administrator.
 
-### Where do I log bugs and issuse?
+### Where do I log bugs and issues?
 
 At http://issues.joomla.org (pending registration of this repository).
 
